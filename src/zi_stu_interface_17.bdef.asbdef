@@ -1,0 +1,21 @@
+managed implementation in class zbp_i_stu_interface_17 unique;
+strict ( 2 );
+
+define behavior for ZI_STU_INTERFACE_17 //alias <alias_name>
+persistent table zdbdet_17
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly:update ) RollNo;
+
+  mapping for ZDBDET_17 {
+  RollNo = roll_no;
+  Sub = sub;
+  Phone = phone;
+  }
+
+}

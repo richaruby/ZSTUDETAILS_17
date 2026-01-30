@@ -1,0 +1,31 @@
+@Metadata.layer: #CORE
+annotate entity ZC_STU_CONSUMPTION_17
+    with 
+{
+    @UI.facet: [
+   {
+     id      : 'Header',
+     purpose : #STANDARD,
+     type    : #IDENTIFICATION_REFERENCE,
+     label   : 'STUDENT DETAILS',
+     position: 10
+   }
+  ]
+ 
+  @UI: { lineItem:[{ position: 10 , label : 'Roll No' }],
+         identification:[{ position: 10  , label : 'Roll No' }] }
+         RollNo;
+         
+         @UI: { lineItem:[{ position: 20 , label : 'NAME' }],
+         identification:[{ position: 20  , label : 'NAME' }] }
+         Name ;
+         
+         @UI: { lineItem:[{ position: 30 , label : 'SUB' }],
+         identification:[{ position: 30  , label : 'SUB' }] }
+         Sub;
+         
+         @UI: { lineItem:[{ position: 10 , label : 'PHONE' }],
+         identification:[{ position: 10  , label : 'PHONE' }] }
+         Phone;
+    
+}
